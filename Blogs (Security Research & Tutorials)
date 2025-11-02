@@ -1,0 +1,36 @@
+
+---
+
+## ✍️ 2. Blogs (Security Research & Tutorials)
+
+GitHub supports **Markdown-based blogs** using:
+- **GitHub Pages** (static blog)
+- **README-based articles**
+- Or you can connect **Jekyll** / **Hugo** for a pro website look
+
+### 🔹 Blog Topic Ideas (for you)
+| Category | Blog Title Idea |
+|-----------|-----------------|
+| 🧠 Ethical Hacking Basics | “How Ethical Hackers Think: A Beginner’s Guide” |
+| 🔍 OSINT | “Finding Hidden Data with Metadata Analysis” |
+| 🔒 Network Security | “Understanding Port Scanning & Reconnaissance” |
+| 🧰 Tools | “Building a Simple Vulnerability Scanner in Python” |
+| 💬 Research | “How Social Engineering Exploits Human Psychology” |
+| ⚙️ GitHub | “How to Use GitHub to Build Your Security Portfolio” |
+
+---
+
+### 💻 Where to Host Your Blog
+1. **GitHub Pages** — free & perfect for personal sites  
+   → [https://pages.github.com](https://pages.github.com)
+2. **Dev.to** — tech writing site that links with GitHub  
+   → [https://dev.to](https://dev.to)
+3. **Medium** — professional platform for exposure  
+   → [https://medium.com](https://medium.com)
+
+---
+
+## 🧩 3. Combine Tools + Blogs = Portfolio Power
+
+Here’s how your GitHub can look:
+
